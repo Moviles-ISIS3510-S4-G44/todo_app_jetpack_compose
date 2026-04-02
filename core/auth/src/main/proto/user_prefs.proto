@@ -1,0 +1,8 @@
+syntax = "proto3";
+package edu.todo.auth.api;
+
+message UserPreferences {
+  string access_token = 1;
+  string refresh_token = 2;
+  bool is_logged_in = 3;
+}
